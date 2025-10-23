@@ -10,7 +10,7 @@ function ProductPage() {
   const Params = useParams<{ id: string }>();
   const [SingleP, setSingleP] = useState<IProducts>();
 
-  const { RemoveFromCart, HandleIncreaseProduct, CartItems, GetProductqty, RemoveProduct } =
+  const { RemoveFromCart, HandleIncreaseProduct,  GetProductqty, RemoveProduct } =
     useShopCartContext();
 
   useEffect(() => {
@@ -21,7 +21,7 @@ function ProductPage() {
 
   return (
     <ShopContainer>
-      <div className="bg-slate-100 py-6 px-2 sm:px-4 lg:px-8 min-h-screen">
+      <div className="bg-slate-100 py-6 px-2 sm:px-4 lg:px-8 min-h-screen mt-12">
         <div className="max-w-6xl mx-auto bg-white rounded-lg shadow-md p-4 sm:p-6 lg:p-8">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-6">
             {/* بخش اطلاعات محصول */}

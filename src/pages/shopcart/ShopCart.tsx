@@ -27,7 +27,7 @@ export const ShopCart = () => {
   }
 
   return (
-    <div className="bg-blue-50 min-h-[90vh] py-6">
+    <div className="bg-blue-50 min-h-[90vh] py-6 mt-16">
       <ShopContainer>
         {CartItems.length > 0 ? (
           <div className="flex flex-col md:flex-row gap-6">

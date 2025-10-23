@@ -3,13 +3,12 @@ import { IProducts } from "../../types/services";
 // type IProductItem = IProducts;
 export function ProductItem({ image, description, title, price }: IProducts) {
     return (
-        <div className="shadow rounded-md border mt-3 py-5 bg-blue-200 h-[480px] sm:h-[400px] md:h-[320px] " >
+        <div className="shadow rounded-md  mt-3 py-5 bg-slate-50 h-[480px] sm:h-[400px] md:h-[320px] border-2 border-slate-400" >
             <img
-                className=" border shadow h-28 w-32 "
+                className=" ml-2 shadow h-28 w-32 rounded-md"
                 src={image}
             />
             <div className="flex flex-row-reverse justify-between px-2 my-2">
-                <p className="font-bold">:عنوان محصول</p>
                 <h2 className="font-semibold">{title}</h2>
 
             </div>

@@ -16,4 +16,14 @@ html, body {
   footer {
     margin-top: auto;
   }
+
+  @font-face {
+  font-family: 'Nassim';
+  src: url('/src/assets/fonts/Nassim.woff2') format('woff2');
+  font-weight: normal;
+  font-style: normal;
+}
+body {
+  font-family: 'Nassim', sans-serif;
+}
   

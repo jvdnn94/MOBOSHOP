@@ -46,8 +46,8 @@ export function ShopCartProvider({ children }: IShopCartProvider): ReactNode {
 
     const RemoveFromCart = (ItemId: number) => {
         setCartItems((currentItems) => {
-            let selectItems = currentItems.find((item) => item.id === ItemId);
-            if (selectItems?.qty === 1) {
+            const SelectItems = currentItems.find((item) => item.id === ItemId);
+            if (SelectItems?.qty === 1) {
                 return currentItems.filter((item) => item.id !== ItemId);
             } else {
                 return currentItems.map((item) => {

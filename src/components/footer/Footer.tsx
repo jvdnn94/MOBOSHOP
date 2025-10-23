@@ -1,32 +1,28 @@
-import React from "react";
-
-
+import MOBOLOGO from "../../assets/images/MOBOLOGO.png"
 const Footer = () => {
   return (
-    <footer className="bg-gray-800 text-white py-8 w-full  bottom-0 z-50">
-      <div className="container mx-auto px-4">
+    <footer className="bg-gray-800 text-white py-8 w-full  bottom-0 z-50 "
+    dir="rtl">
+      <div className="container mx-auto ">
         <div className="flex flex-col md:flex-row justify-between items-center">
           {/* لوگو و توضیحات کوتاه */}
           <div className="mb-4 md:mb-0">
-            <h2 className="text-2xl font-bold">لوگو</h2>
-            <p className="mt-2 text-gray-400">توضیحات کوتاه درباره شرکت یا سایت.</p>
+            <img src={MOBOLOGO} alt="لوگوی سایت" className="w-24"/>
+            <p className="mt-2 text-gray-400 lg:w-[14vw]" >  این یک فروشگاه ساده فروش موبایل و لوازم جانبی و الکترونیک و پوشاک می باشد</p>
           </div>
 
           {/* شبکه‌های اجتماعی */}
-          <div className="flex flex-col md:flex-row items-center">
-            <h2 className="mb-4 md:mb-0 md:mr-4">ما را در شبکه‌های اجتماعی دنبال کنید</h2>
-            <div className="flex space-x-4 mb-4 md:mb-0">
-              <a href="#" className="text-gray-400 hover:text-white transition-colors duration-200">
-                <svg className="w-6 h-6 fill-current" viewBox="0 0 24 24"><path d="M...Z" /></svg> {/* آیکن فیسبوک */}
+          <div className="flex flex-row md:flex-col items-center justify-center md:ml-24">
+            <h2 className="mb-0 md:mb-4 ">ما را در شبکه‌های اجتماعی دنبال کنید</h2>
+           <div className="flex gap-5">
+              <a href="#" aria-label="Instagram" className="hover:text-pink-400">
+                <i className="fab fa-instagram text-2xl"></i>
               </a>
-              <a href="#" className="text-gray-400 hover:text-white transition-colors duration-200">
-                <svg className="w-6 h-6 fill-current" viewBox="0 0 24 24"><path d="M...Z" /></svg> {/* آیکن توییتر */}
+              <a href="#" aria-label="Telegram" className="hover:text-blue-400">
+                <i className="fab fa-telegram-plane text-2xl"></i>
               </a>
-              <a href="#" className="text-gray-400 hover:text-white transition-colors duration-200">
-                <svg className="w-6 h-6 fill-current" viewBox="0 0 24 24"><path d="M...Z" /></svg> {/* آیکن اینستاگرام */}
-              </a>
-              <a href="#" className="text-gray-400 hover:text-white transition-colors duration-200">
-                <svg className="w-6 h-6 fill-current" viewBox="0 0 24 24"><path d="M...Z" /></svg> {/* آیکن تلگرام */}
+              <a href="#" aria-label="Twitter" className="hover:text-sky-400">
+                <i className="fab fa-twitter text-2xl"></i>
               </a>
             </div>
           </div>

@@ -5,7 +5,7 @@ interface Container {
 }
 
 function ShopContainer({ children }: Container): ReactNode {
-  return <div className='container items-center justify-between  mx-auto mt-20'>
+  return <div className='container items-center justify-between  mx-auto mt-15'>
     {children}
     </div>;
 }
