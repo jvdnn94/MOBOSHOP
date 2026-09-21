@@ -32,14 +32,14 @@ export const ShopCart = () => {
         {CartItems.length > 0 ? (
           <div className="flex flex-col md:flex-row gap-6">
             {/* بخش آیتم‌ها */}
-            <div className="flex-1 space-y-4">
+            <div className="flex-1 space-y-4" dir="rtl">
               {CartItems.map((item) => (
                 <CartItem key={item.id} {...item} />
               ))}
             </div>
 
             {/* بخش مجموع قیمت */}
-            <div className="md:w-1/3">
+            <div className="md:w-1/3" dir="rtl">
               <div className="bg-slate-200 rounded-lg shadow p-5 sticky top-6">
                 <p className="text-lg font-semibold mb-3 text-right">
                   مبلغ قابل پرداخت:
@@ -49,7 +49,7 @@ export const ShopCart = () => {
                 </p>
                 <Button
                   className="w-full py-3 text-lg"
-                  variant="succes"
+                  variant="success"
                 >
                   ثبت سفارش
                 </Button>

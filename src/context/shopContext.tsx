@@ -1,23 +1,15 @@
-import { createContext, ReactNode, useContext } from "react";
+import { createContext,  useContext } from "react";
 import { UseLocalStorage } from "../hooks/UseLocalstorage";
-
-interface IShopCartProvider {
-    children: ReactNode
-}
-
-interface ICartItem {
-    id: number,
-    qty: number
-}
-
-interface IShopCartContext {
+import { ICartItem } from "../types/services";
+export interface IShopCartContext {
     CartItems: ICartItem[],
     HandleIncreaseProduct: (id: number) => void;
     RemoveFromCart: (id: number) => void;
-    GetProductqty: (id: number) => number;
+    GetProductqty: (id: number ) => number;
     RemoveProduct: (id: number) => void;
     CartQty: number;
 }
+
 export const ShopCartContext = createContext({} as IShopCartContext);
 
 export const useShopCartContext = () => {
@@ -27,7 +19,8 @@ export const useShopCartContext = () => {
     )
 }
 
-export function ShopCartProvider({ children }: IShopCartProvider): ReactNode {
+
+export function ShopCartProvider({ children }: {children: React.ReactNode}){
 
     const [CartItems, setCartItems] = UseLocalStorage<ICartItem[]>("CartItems", []);
 

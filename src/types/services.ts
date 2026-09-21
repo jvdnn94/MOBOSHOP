@@ -13,3 +13,8 @@ export interface IProductsRating {
   rate: number
   count: number
 }
+export interface ICartItem {
+    id: number,
+    qty: number
+}
+

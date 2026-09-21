@@ -5,14 +5,22 @@ export default {
     "./src/**/*.{js,ts,jsx,tsx}",
   ],
   theme: {
-    extend: {},
-  },
-  plugins: [],
-  theme: {
-  extend: {
-    fontFamily: {
-      nassim: ['Nassim', 'sans-serif'],
+    extend: {
+      fontFamily: {
+        nassim: ["Nassim", "sans-serif"],
+      },
+    },
+    container: {
+      center: true,
+      padding: "1.25rem",
+      screens: {
+        sm: 640,    // بدون px و بدون ""
+        md: 768,
+        lg: 1024,
+        xl: 1280,
+        "2xl": 1536,
+      },
     },
   },
-},
-}
+  plugins: [],
+};

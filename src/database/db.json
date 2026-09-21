@@ -1,0 +1,528 @@
+{
+  "products": [
+    {
+      "id": "1",
+      "title": "کوله‌پشتی Fjallraven Foldsack No.1",
+      "title_en": "Fjallraven Backpack",
+      "price": 6500000,
+      "description": "کوله‌پشتی Fjallraven با طراحی مدرن و بادوام، مناسب استفاده روزمره و طبیعت‌گردی است. دارای فضای کافی برای لپ‌تاپ تا 15 اینچ و لوازم ضروری شما. جنس مقاوم و ضدخش آن طول عمر محصول را تضمین می‌کند. دارای بندهای قابل تنظیم و راحت برای حمل طولانی مدت.",
+      "category": "men's clothing",
+      "image": "https://fakestoreapi.com/img/81fPKd-2AYL._AC_SL1500_t.png",
+      "rating": {
+        "rate": 3.9,
+        "count": 120
+      }
+    },
+    {
+      "id": "2",
+      "title": "تی‌شرت مردانه کژوال اسلیم فیت",
+      "title_en": "Mens Casual Slim Fit T-Shirt",
+      "price": 1300000,
+      "description": "تی‌شرت مردانه کژوال با طراحی اسلیم فیت، راحت و سبک است. پارچه نرم و تنفس‌پذیر آن برای استفاده روزمره عالی است. مناسب برای ورزش یا مهمانی‌های غیررسمی. دوخت دقیق و با کیفیت، ظاهر جذابی به شما می‌بخشد.",
+      "category": "men's clothing",
+      "image": "https://fakestoreapi.com/img/71-3HjGNDUL._AC_SY879._SX._UX._SY._UY_t.png",
+      "rating": {
+        "rate": 4.1,
+        "count": 259
+      }
+    },
+    {
+      "id": "3",
+      "title": "کاپشن مردانه کتان ضدآب",
+      "title_en": "Mens Cotton Waterproof Jacket",
+      "price": 3300000,
+      "description": "کاپشن کتان مردانه با قابلیت ضدآب، انتخابی ایده‌آل برای پاییز و زمستان است. ضدباد و گرم، برای شرایط آب و هوایی مختلف مناسب است. طراحی شیک و راحت برای استفاده روزمره یا سفر. دارای جیب‌های کاربردی و کیفیت ساخت بالا.",
+      "category": "men's clothing",
+      "image": "https://fakestoreapi.com/img/71li-ujtlUL._AC_UX679_t.png",
+      "rating": {
+        "rate": 4.7,
+        "count": 500
+      }
+    },
+    {
+      "id": "4",
+      "title": "شلوار جین مردانه اسلیم فیت",
+      "title_en": "Mens Slim Fit Jeans",
+      "price": 950000,
+      "description": "شلوار جین مردانه اسلیم فیت با پارچه مقاوم و با کیفیت ساخته شده است. طراحی باریک و فیت عالی، راحتی و آزادی حرکت را فراهم می‌کند. مناسب استفاده روزمره یا مجالس غیررسمی. رنگ و دوام آن طولانی مدت شما را راضی نگه می‌دارد.",
+      "category": "men's clothing",
+      "image": "https://fakestoreapi.com/img/71YXzeOuslL._AC_UY879_t.png",
+      "rating": {
+        "rate": 2.1,
+        "count": 430
+      }
+    },
+    {
+      "id": "5",
+      "title": "دستبند طلا و نقره جان هاردی مدل ناگا",
+      "title_en": "John Hardy Naga Bracelet",
+      "price": 41000000,
+      "description": "دستبند John Hardy مدل ناگا، تلفیقی از طلا و نقره با طراحی خاص است. الهام گرفته از افسانه‌های اژدهای دریایی، جلوه‌ای شیک و متفاوت دارد. مناسب هدیه یا استفاده شخصی با استایل‌های خاص. کیفیت ساخت و جزئیات دقیق آن ارزش واقعی محصول را نشان می‌دهد.",
+      "category": "jewelery",
+      "image": "https://fakestoreapi.com/img/71pWzhdJNwL._AC_UL640_QL65_ML3_t.png",
+      "rating": {
+        "rate": 4.6,
+        "count": 400
+      }
+    },
+    {
+      "id": "6",
+      "title": "انگشتر طلا میکروپاوه",
+      "title_en": "Gold Micropave Ring",
+      "price": 11800000,
+      "description": "انگشتر طلا با طراحی میکروپاوه، ظریف و درخشان است. مناسب استفاده روزمره و مجالس رسمی. سبک مینیمال، ظاهری شیک و مدرن به دستان شما می‌بخشد. کیفیت بالای طلا و نگین‌ها طول عمر محصول را تضمین می‌کند.",
+      "category": "jewelery",
+      "image": "https://fakestoreapi.com/img/61sbMiUnoGL._AC_UL640_QL65_ML3_t.png",
+      "rating": {
+        "rate": 3.9,
+        "count": 70
+      }
+    },
+    {
+      "id": "7",
+      "title": "انگشتر پرنسس با روکش طلای سفید",
+      "title_en": "Princess Cut White Gold Ring",
+      "price": 590000,
+      "description": "انگشتر پرنسس با روکش طلای سفید، کلاسیک و شیک است. نگین درخشان و طراحی ظریف آن توجه هر بیننده‌ای را جلب می‌کند. مناسب هدیه یا استفاده شخصی برای مراسم خاص. دوام و کیفیت بالای مواد اولیه تضمین کننده عمر طولانی محصول است.",
+      "category": "jewelery",
+      "image": "https://fakestoreapi.com/img/71YAIFU48IL._AC_UL640_QL65_ML3_t.png",
+      "rating": {
+        "rate": 3,
+        "count": 400
+      }
+    },
+    {
+      "id": "8",
+      "title": "گوشواره تونل رزگلد استیل",
+      "title_en": "Rose Gold Tunnel Earrings",
+      "price": 650000,
+      "description": "گوشواره تونل رزگلد از استیل ضدحساسیت ساخته شده است. طراحی خاص و مدرن، مناسب تیپ‌های جوان‌پسند و روزمره است. سبک و راحت برای استفاده طولانی مدت. رنگ رزگلد آن جلوه‌ای جذاب و متفاوت به استایل شما می‌دهد.",
+      "category": "jewelery",
+      "image": "https://fakestoreapi.com/img/51UDEzMJVpL._AC_UL640_QL65_ML3_t.png",
+      "rating": {
+        "rate": 1.9,
+        "count": 100
+      }
+    },
+    {
+      "id": "9",
+      "title": "هارد اکسترنال WD 2TB Elements",
+      "title_en": "WD 2TB External Hard Drive",
+      "price": 3800000,
+      "description": "هارد اکسترنال WD با ظرفیت 2 ترابایت، گزینه‌ای عالی برای ذخیره‌سازی داده‌ها است. اتصال سریع USB 3.0 و انتقال بدون مشکل فایل‌ها را فراهم می‌کند. طراحی جمع و جور و مقاوم، مناسب استفاده روزمره و سفر. عمر طولانی و کیفیت ساخت بالا از ویژگی‌های کلیدی آن است.",
+      "category": "electronics",
+      "image": "https://fakestoreapi.com/img/61IBBVJvSDL._AC_SY879_t.png",
+      "rating": {
+        "rate": 3.3,
+        "count": 203
+      }
+    },
+    {
+      "id": "10",
+      "title": "اس‌اس‌دی SanDisk PLUS 1TB",
+      "title_en": "SanDisk 1TB SSD Plus",
+      "price": 6500000,
+      "description": "اس‌اس‌دی SanDisk با ظرفیت 1 ترابایت و سرعت بالا مناسب ارتقاء سیستم شماست. نصب آسان و عملکرد سریع، تجربه کاربری روان را تضمین می‌کند. طول عمر بالا و فناوری پیشرفته NAND از ویژگی‌های کلیدی آن است. مناسب برای استفاده روزمره و ذخیره فایل‌های حجیم.",
+      "category": "electronics",
+      "image": "https://fakestoreapi.com/img/61U7T1koQqL._AC_SX679_t.png",
+      "rating": {
+        "rate": 2.9,
+        "count": 470
+      }
+    },
+    {
+      "id": "11",
+      "title": "اس‌اس‌دی Silicon Power 256GB",
+      "title_en": "Silicon Power 256GB SSD",
+      "price": 6500000,
+      "description": "اس‌اس‌دی با تکنولوژی 3D NAND و سرعت فوق‌العاده",
+      "category": "electronics",
+      "image": "https://fakestoreapi.com/img/71kWymZ+c+L._AC_SX679_t.png",
+      "rating": {
+        "rate": 4.8,
+        "count": 319
+      }
+    },
+    {
+      "id": "12",
+      "title": "هارد گیمینگ WD 4TB برای PS4",
+      "title_en": "WD 4TB Gaming Drive PS4",
+      "price": 6800000,
+      "description": "گسترش فضای ذخیره‌سازی کنسول، نصب آسان",
+      "category": "electronics",
+      "image": "https://fakestoreapi.com/img/61mtL65D4cL._AC_SX679_t.png",
+      "rating": {
+        "rate": 4.8,
+        "count": 400
+      }
+    },
+    {
+      "id": "13",
+      "title": "مانیتور Acer SB220Q 21.5 اینچ IPS",
+      "title_en": "Acer SB220Q 21.5 IPS Monitor",
+      "price": 35500000,
+      "description": "مانیتور فول اچ‌دی فوق باریک با کیفیت تصویر عالی",
+      "category": "electronics",
+      "image": "https://fakestoreapi.com/img/81QpkIctqPL._AC_SX679_t.png",
+      "rating": {
+        "rate": 2.9,
+        "count": 250
+      }
+    },
+    {
+      "id": "14",
+      "title": "مانیتور گیمینگ خمیده سامسونگ 49 اینچ",
+      "title_en": "Samsung 49 Curved Gaming Monitor",
+      "price": 59000000,
+      "description": "مانیتور فوق عریض 32:9 با پشتیبانی HDR",
+      "category": "electronics",
+      "image": "https://fakestoreapi.com/img/81Zt42ioCgL._AC_SX679_t.png",
+      "rating": {
+        "rate": 2.2,
+        "count": 140
+      }
+    },
+    {
+      "id": "15",
+      "title": "کاپشن اسنوبرد زنانه BIYLACLESEN",
+      "title_en": "BIYLACLESEN Womens Snowboard Jacket",
+      "price": 3400000,
+      "description": "کاپشن گرم و ضدآب با لایه داخلی جدا شونده",
+      "category": "women's clothing",
+      "image": "https://fakestoreapi.com/img/51Y5NI-I5jL._AC_UX679_t.png",
+      "rating": {
+        "rate": 2.6,
+        "count": 235
+      }
+    },
+    {
+      "id": "16",
+      "title": "کاپشن چرم مصنوعی زنانه Lock and Love",
+      "title_en": "Lock and Love Faux Leather Jacket",
+      "price": 1780000,
+      "description": "کاپشن شیک و گرم با کلاه جدا شونده",
+      "category": "women's clothing",
+      "image": "https://fakestoreapi.com/img/81XH0e8fefL._AC_UY879_t.png",
+      "rating": {
+        "rate": 2.9,
+        "count": 340
+      }
+    },
+    {
+      "id": "17",
+      "title": "بارانی راه‌راه زنانه",
+      "title_en": "Womens Striped Rain Jacket",
+      "price": 2380000,
+      "description": "بارانی سبک و شیک با طراحی راه‌راه",
+      "category": "women's clothing",
+      "image": "https://fakestoreapi.com/img/71HblAHs5xL._AC_UY879_-2t.png",
+      "rating": {
+        "rate": 3.8,
+        "count": 679
+      }
+    },
+    {
+      "id": "19",
+      "title": "تی‌شرت زنانه Opna جذب رطوبت",
+      "title_en": "Opna Womens Moisture Wicking T-Shirt",
+      "price": 470000,
+      "description": "تی‌شرت سبک و خنک مناسب ورزش و استفاده روزمره",
+      "category": "women's clothing",
+      "image": "https://fakestoreapi.com/img/51eg55uWmdL._AC_UX679_t.png",
+      "rating": {
+        "rate": 4.5,
+        "count": 146
+      }
+    },
+    {
+      "id": "20",
+      "title": "تی‌شرت نخی زنانه DANVOUY",
+      "title_en": "DANVOUY Womens Cotton T-Shirt",
+      "price": 770000,
+      "description": "تی‌شرت با پارچه نرم و کشسان، طرح چاپی",
+      "category": "women's clothing",
+      "image": "https://fakestoreapi.com/img/61pHAEJ4NML._AC_UX679_t.png",
+      "rating": {
+        "rate": 3.6,
+        "count": 145
+      }
+    },
+    {
+      "id": "21",
+      "title": "محصول تست ۱",
+      "title_en": "Test Product 1",
+      "price": 950000,
+      "description": "محصول تستی با کیفیت بالا و طراحی استاندارد. مناسب آزمایش و ارزیابی عملکرد سیستم‌ها و نرم‌افزارها. سبک و قابل حمل، تجربه راحتی را فراهم می‌کند. برای بررسی ویژگی‌ها و تست اولیه ایده‌آل است.",
+      "category": "women's clothing",
+      "image": "https://fakestoreapi.com/img/71z3kpMAYsL._AC_UY879_t.png",
+      "rating": {
+        "rate": 3.5,
+        "count": 120
+      }
+    },
+    {
+      "id": "23",
+      "title": "گجت جدید رندوم",
+      "title_en": "Random New Gadget",
+      "price": 4750000,
+      "description": "گجت الکترونیکی مدرن با امکانات نوآورانه. طراحی جمع و جور و قابل حمل برای استفاده روزمره. مناسب افراد علاقه‌مند به تکنولوژی و ابزارهای هوشمند. کیفیت ساخت بالا و عملکرد قابل اعتماد از ویژگی‌های آن است.",
+      "category": "electronics",
+      "image": "https://fakestoreapi.com/img/61IBBVJvSDL._AC_SY879_t.png",
+      "rating": {
+        "rate": 4.4,
+        "count": 80
+      }
+    },
+    {
+      "id": "24",
+      "title": "کلاه تابستانی کژوال",
+      "title_en": "Casual Summer Hat",
+      "price": 1180000,
+      "description": "کلاه تابستانی سبک و شیک مناسب روزهای گرم و آفتابی. طراحی مدرن و راحت برای استفاده طولانی مدت. مناسب گردش و فعالیت‌های فضای باز. جنس باکیفیت و ضدتعریق، استایل شما را تکمیل می‌کند.",
+      "category": "women's clothing",
+      "image": "https://fakestoreapi.com/img/71HblAHs5xL._AC_UY879_-2t.png",
+      "rating": {
+        "rate": 4.2,
+        "count": 65
+      }
+    },
+    {
+      "id": "25",
+      "title": "کفش ورزشی مردانه نایک",
+      "title_en": "Nike Mens Sports Shoes",
+      "price": 2950000,
+      "description": "کفش ورزشی نایک با طراحی ارگونومیک و راحت. مناسب دویدن، ورزش و استفاده روزمره. جنس مقاوم و زیره با دوام، ثبات و راحتی را تضمین می‌کند. ظاهر مدرن و استایل اسپرت برای هر موقعیتی مناسب است.",
+      "category": "men's clothing",
+      "image": "https://fakestoreapi.com/img/71li-ujtlUL._AC_UX679_t.png",
+      "rating": {
+        "rate": 4.5,
+        "count": 120
+      }
+    },
+    {
+      "id": "26",
+      "title": "کیف پول چرم لوکس",
+      "title_en": "Luxury Leather Wallet",
+      "price": 2380000,
+      "description": "کیف پول لوکس از چرم اصل با طراحی شیک و محکم. چندین محفظه برای کارت‌ها و پول نقد دارد. مناسب استفاده روزمره و هدیه دادن. دوام بالا و کیفیت ساخت، ارزش واقعی محصول را نشان می‌دهد.",
+      "category": "jewelery",
+      "image": "https://fakestoreapi.com/img/71pWzhdJNwL._AC_UL640_QL65_ML3_t.png",
+      "rating": {
+        "rate": 4.7,
+        "count": 78
+      }
+    },
+    {
+      "id": "27",
+      "title": "هدفون بلوتوث بی‌سیم",
+      "title_en": "Wireless Bluetooth Headphones",
+      "price": 3550000,
+      "description": "هدفون بی‌سیم با کیفیت صدای عالی و باتری طولانی مدت. مناسب مکالمه، موسیقی و بازی‌های دیجیتال. طراحی راحت و سبک برای استفاده طولانی مدت. اتصال آسان به دستگاه‌های مختلف و عملکرد پایدار از مزایای کلیدی است.",
+      "category": "electronics",
+      "image": "https://fakestoreapi.com/img/81QpkIctqPL._AC_SX679_t.png",
+      "rating": {
+        "rate": 4.3,
+        "count": 210
+      }
+    },
+    {
+      "id": "28",
+      "title": "پیراهن تابستانی زنانه",
+      "title_en": "Womens Summer Dress",
+      "price": 2080000,
+      "description": "پیراهن تابستانی زنانه سبک و رنگارنگ، مناسب تفریحات و مهمانی‌های روزمره. پارچه نرم و خنک، راحتی کامل را فراهم می‌کند. طراحی شیک و مدرن استایل شما را تکمیل می‌کند. مناسب استفاده در روزهای گرم و آفتابی است.",
+      "category": "women's clothing",
+      "image": "https://fakestoreapi.com/img/51Y5NI-I5jL._AC_UX679_t.png",
+      "rating": {
+        "rate": 4.6,
+        "count": 95
+      }
+    },
+    {
+      "id": "29",
+      "title": "پیراهن مردانه کژوال",
+      "title_en": "Mens Casual Shirt",
+      "price": 1780000,
+      "description": "پیراهن مردانه کژوال با پارچه نرم و تنفس‌پذیر. مناسب استفاده روزمره و مجالس غیررسمی. طراحی شیک و راحت، فیت عالی برای انواع تیپ‌ها. کیفیت دوخت و دوام بالا از ویژگی‌های بارز آن است.",
+      "category": "men's clothing",
+      "image": "https://fakestoreapi.com/img/71-3HjGNDUL._AC_SY879._SX._UX._SY._UY_t.png",
+      "rating": {
+        "rate": 4.1,
+        "count": 140
+      }
+    },
+    {
+      "id": "30",
+      "title": "گوشواره حلقه‌ای طلا",
+      "title_en": "Gold Hoop Earrings",
+      "price": 1540000,
+      "description": "گوشواره حلقه‌ای با روکش طلا، سبک و شیک برای استفاده روزمره. مناسب مجالس و تیپ‌های رسمی یا نیمه‌رسمی. طراحی جذاب و مقاوم، طول عمر بالا را تضمین می‌کند. جلوه خاص و مدرن به استایل شما می‌بخشد.",
+      "category": "jewelery",
+      "image": "https://fakestoreapi.com/img/51UDEzMJVpL._AC_UL640_QL65_ML3_t.png",
+      "rating": {
+        "rate": 4.5,
+        "count": 60
+      }
+    },
+    {
+      "id": "31",
+      "title": "شارژر همراه 20000 میلی‌آمپر",
+      "title_en": "20000mAh Power Bank",
+      "price": 1360000,
+      "description": "پاوربانک با ظرفیت 20000 میلی‌آمپر و شارژ سریع. مناسب سفر، کار و استفاده روزمره. طراحی جمع و جور و سبک برای حمل آسان. شارژ پایدار و طول عمر بالا از ویژگی‌های کلیدی آن است.",
+      "category": "electronics",
+      "image": "https://fakestoreapi.com/img/61U7T1koQqL._AC_SX679_t.png",
+      "rating": {
+        "rate": 4.4,
+        "count": 180
+      }
+    },
+    {
+      "id": "32",
+      "title": "کفش دویدن زنانه",
+      "title_en": "Womens Running Shoes",
+      "price": 3250000,
+      "description": "کفش دویدن زنانه سبک و راحت، مناسب ورزش و پیاده‌روی روزانه. طراحی ارگونومیک و تهویه مناسب پا را خنک نگه می‌دارد. زیره مقاوم و انعطاف‌پذیر، راحتی و امنیت را فراهم می‌کند. ظاهر شیک و رنگ‌بندی جذاب استایل شما را کامل می‌کند.",
+      "category": "women's clothing",
+      "image": "https://fakestoreapi.com/img/51eg55uWmdL._AC_UX679_t.png",
+      "rating": {
+        "rate": 4.3,
+        "count": 85
+      }
+    },
+    {
+      "id": "33",
+      "title": "ساعت کلاسیک مردانه",
+      "title_en": "Mens Classic Watch",
+      "price": 5300000,
+      "description": "ساعت کلاسیک مردانه با بند چرمی و طراحی شیک. مناسب استفاده روزمره و مجالس رسمی. دقت بالا و دوام طولانی از ویژگی‌های کلیدی است. طراحی مدرن و جذاب، استایل شما را تکمیل می‌کند.",
+      "category": "men's clothing",
+      "image": "https://fakestoreapi.com/img/71YXzeOuslL._AC_UY879_t.png",
+      "rating": {
+        "rate": 4.6,
+        "count": 110
+      }
+    },
+    {
+      "id": "34",
+      "title": "کفش نایک ایر زوم پگاسوس 39",
+      "title_en": "Nike Air Zoom Pegasus 39",
+      "price": 7700000,
+      "description": "کفش دویدن حرفه‌ای نایک با تکنولوژی زوم ایر، سبک و مقاوم. مناسب ورزشکاران و استفاده روزمره. تهویه مناسب و زیره انعطاف‌پذیر راحتی را تضمین می‌کند. طراحی مدرن و جذاب، استایل اسپرت شما را تکمیل می‌کند.",
+      "category": "men's clothing",
+      "image": "https://fakestoreapi.com/img/71li-ujtlUL._AC_UX679_t.png",
+      "rating": {
+        "rate": 4.7,
+        "count": 890
+      }
+    },
+    {
+      "id": "35",
+      "title": "عینک آفتابی ری‌بن اویاتور کلاسیک",
+      "title_en": "Ray-Ban Aviator Classic Sunglasses",
+      "price": 10600000,
+      "description": "عینک آفتابی ری‌بن مدل اویاتور کلاسیک با لنز پولارایز. مناسب محافظت از چشم در برابر نور خورشید و تابش UV. طراحی مدرن و آیکونیک، استایل شما را کامل می‌کند. قاب مقاوم و سبک برای استفاده طولانی مدت.",
+      "category": "men's clothing",
+      "image": "https://fakestoreapi.com/img/71-3HjGNDUL._AC_SY879._SX._UX._SY._UY_t.png",
+      "rating": {
+        "rate": 4.8,
+        "count": 620
+      }
+    },
+    {
+      "id": "36",
+      "title": "هدفون سامسونگ گلکسی بادز پرو 2",
+      "title_en": "Samsung Galaxy Buds Pro 2",
+      "price": 13600000,
+      "description": "هدفون بی‌سیم سامسونگ با نویزکنسلینگ فعال و کیفیت صدای عالی. باتری طولانی و اتصال پایدار، تجربه کاربری راحتی را فراهم می‌کند. مناسب موسیقی، تماس و بازی‌های دیجیتال. طراحی جمع و جور و سبک برای استفاده روزمره.",
+      "category": "electronics",
+      "image": "https://fakestoreapi.com/img/81QpkIctqPL._AC_SX679_t.png",
+      "rating": {
+        "rate": 4.5,
+        "count": 1450
+      }
+    },
+    {
+      "id": "37",
+      "title": "اپل واچ سری 9 (45mm)",
+      "title_en": "Apple Watch Series 9 45mm",
+      "price": 25400000,
+      "description": "ساعت هوشمند اپل سری 9 با نمایشگر همیشه روشن و امکانات پیشرفته. مناسب ورزش، سلامتی و مدیریت روزمره. طراحی مدرن و مقاوم، مناسب استفاده طولانی مدت. اتصال پایدار و قابلیت‌های هوشمند، تجربه بی‌نظیری ارائه می‌دهد.",
+      "category": "electronics",
+      "image": "https://fakestoreapi.com/img/61mtL65D4cL._AC_SX679_t.png",
+      "rating": {
+        "rate": 4.9,
+        "count": 3200
+      }
+    },
+    {
+      "id": "38",
+      "title": "انگشتر پاندورا قلب درخشان",
+      "title_en": "Pandora Shining Heart Ring",
+      "price": 5000000,
+      "description": "انگشتر نقره پاندورا با نگین زیرکونیا درخشان. مناسب استفاده روزمره و مراسم خاص. طراحی قلبی شکل و مینیمال جلوه‌ای شیک دارد. کیفیت بالا و دوام طولانی محصول از ویژگی‌های برجسته آن است.",
+      "category": "jewelery",
+      "image": "https://fakestoreapi.com/img/71YAIFU48IL._AC_UL640_QL65_ML3_t.png",
+      "rating": {
+        "rate": 4.6,
+        "count": 380
+      }
+    },
+    {
+      "id": "39",
+      "title": "پیراهن میدی زارا",
+      "title_en": "Zara Midi Dress",
+      "price": 2950000,
+      "description": "پیراهن میدی زنانه زارا با پارچه سبک و طرح گل. مناسب روزهای گرم و مهمانی‌های غیررسمی. طراحی مدرن و راحت برای حرکت آسان. استایل شما را شیک و جذاب جلوه می‌دهد.",
+      "category": "women's clothing",
+      "image": "https://fakestoreapi.com/img/61pHAEJ4NML._AC_UX679_t.png",
+      "rating": {
+        "rate": 4.4,
+        "count": 560
+      }
+    },
+    {
+      "id": "40",
+      "title": "شلوار جین لِویز 511 اسلیم فیت",
+      "title_en": "Levis 511 Slim Fit Jeans",
+      "price": 4130000,
+      "description": "شلوار جین لِویز 511 اسلیم فیت با پارچه باکیفیت و دوام بالا. فیت عالی و انعطاف‌پذیر برای راحتی روزمره. مناسب استفاده در محیط‌های رسمی و غیررسمی. طراحی شیک و مدرن استایل شما را تکمیل می‌کند.",
+      "category": "men's clothing",
+      "image": "https://fakestoreapi.com/img/71YXzeOuslL._AC_UY879_t.png",
+      "rating": {
+        "rate": 4.5,
+        "count": 980
+      }
+    },
+    {
+      "id": "1764425679665",
+      "title": "انگشتر نقره با نگین زیرکونیا2",
+      "title_en": "Silver Zirconia Ring 2",
+      "price": 100000000,
+      "description": "یک محصول صرفا جهت ارزیابی",
+      "image": "https://fakestoreapi.com/img/71YAIFU48IL._AC_UL640_QL65_ML3_t.png",
+      "category": "jewelery",
+      "rating": {
+        "rate": 0,
+        "count": 0
+      }
+    }
+  ],
+  "Discounts": [
+    {
+      "id": "1",
+      "code": "OFF10",
+      "percentage": 10
+    },
+    {
+      "id": "2",
+      "code": "TSX20y",
+      "percentage": 20
+    },
+    {
+      "id": "3",
+      "code": "tfffxa30",
+      "percentage": 30
+    }
+  ]
+}

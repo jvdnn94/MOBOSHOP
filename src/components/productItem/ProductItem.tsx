@@ -1,31 +1,37 @@
-// import React from "react";
 import { IProducts } from "../../types/services";
-// type IProductItem = IProducts;
+
 export function ProductItem({ image, description, title, price }: IProducts) {
     return (
-        <div className="shadow rounded-md  mt-3 py-5 bg-slate-50 h-[480px] sm:h-[400px] md:h-[320px] border-2 border-slate-400" >
-            <img
-                className=" ml-2 shadow h-28 w-32 rounded-md"
-                src={image}
-            />
-            <div className="flex flex-row-reverse justify-between px-2 my-2">
-                <h2 className="font-semibold">{title}</h2>
+        <div className="bg-gray-900/70 text-white shadow-lg/30 rounded-lg border border-gray-700 flex flex-col overflow-hidden h-full md:h-[420px] min-h-[380px] sm:min-h-[400px] md:min-h-[320px] transition-transform duration-300 hover:scale-105">
 
+            {/* تصویر محصول */}
+            <div className="flex justify-center items-center h-40 sm:h-48 md:h-36 p-2 bg-gray-900/80  mx-2 my-1 rounded-lg">
+                <img
+                    src={image}
+                    alt={title}
+                    className="object-contain max-h-full max-w-full rounded-md"
+                />
             </div>
 
-            <div className="px-4 my-2">
-                <p className="line-clamp-2 text-right">{description}    </p>
+            {/* عنوان محصول */}
+            <div className="px-4 py-2 flex-1 flex flex-col justify-between">
+                <h2 className="font-semibold text-right text-lg sm:text-xl line-clamp-2">
+                    {title}
+                </h2>
+                <p className="text-sm text-gray-300 text-right mt-2 line-clamp-3">
+                    {description}
+                </p>
             </div>
-            <div className="flex justify-between flex-row-reverse px-5">
 
-                <span>:قیمت</span>
-                <div className="flex justify-between flex-row-reverse">
-                <h2 className="font-bold"> {price}</h2>
-                
-                <span>تومان</span>
+            {/* قیمت */}
+            <div className="px-4 py-3 bg-gray-900/60 flex justify-between items-center mx-2 mb-1 rounded-lg">
+                <div className="flex items-center gap-1">
+                    <span className="text-gray-300">تومان</span>
+                    <h2 className="font-bold text-green-400">{price}</h2>
                 </div>
-            </div>
+                <span className="text-gray-300">:قیمت</span>
 
+            </div>
         </div>
-    )
+    );
 }

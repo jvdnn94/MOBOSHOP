@@ -1,46 +1,120 @@
-import MOBOLOGO from "../../assets/images/MOBOLOGO.png"
+import MOBOLOGO from "../../assets/images/MOBOLOGO.png";
+import { Instagram, Send as Telegram, Twitter, Phone, MapPin, Mail } from "lucide-react";
+import ShopContainer from "../container/Container";
+
 const Footer = () => {
   return (
-    <footer className="bg-gray-800 text-white py-8 w-full  bottom-0 z-50 "
-    dir="rtl">
-      <div className="container mx-auto ">
-        <div className="flex flex-col md:flex-row justify-between items-center">
-          {/* لوگو و توضیحات کوتاه */}
-          <div className="mb-4 md:mb-0">
-            <img src={MOBOLOGO} alt="لوگوی سایت" className="w-24"/>
-            <p className="mt-2 text-gray-400 lg:w-[14vw]" >  این یک فروشگاه ساده فروش موبایل و لوازم جانبی و الکترونیک و پوشاک می باشد</p>
-          </div>
+      <footer className="bg-gray-950 text-gray-300 border-t border-gray-800">
+      <ShopContainer>
+        <div className="container mx-auto px-4 py-12 md:py-16">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10 lg:gap-8">
 
-          {/* شبکه‌های اجتماعی */}
-          <div className="flex flex-row md:flex-col items-center justify-center md:ml-24">
-            <h2 className="mb-0 md:mb-4 ">ما را در شبکه‌های اجتماعی دنبال کنید</h2>
-           <div className="flex gap-5">
-              <a href="#" aria-label="Instagram" className="hover:text-pink-400">
-                <i className="fab fa-instagram text-2xl"></i>
-              </a>
-              <a href="#" aria-label="Telegram" className="hover:text-blue-400">
-                <i className="fab fa-telegram-plane text-2xl"></i>
-              </a>
-              <a href="#" aria-label="Twitter" className="hover:text-sky-400">
-                <i className="fab fa-twitter text-2xl"></i>
-              </a>
+          {/* بخش لوگو و توضیحات */}
+          <div className="flex flex-col items-center md:items-start text-center md:text-right">
+            <img 
+              src={MOBOLOGO} 
+              alt="لوگوی موبو شاپ" 
+              className="w-32 mb-6 drop-shadow-lg"
+            />
+            <p className="text-gray-400 leading-relaxed max-w-xs">
+              فروشگاه موبو، مرجع تخصصی فروش موبایل، تبلت، لپ‌تاپ، لوازم جانبی و گجت‌های هوشمند با گارانتی اصالت کالا و ارسال سریع به سراسر ایران
+            </p>
+            <div className="mt-6 flex items-center gap-2 text-sm">
+              <span className="px-3 py-1 bg-green-500/20 text-green-400 rounded-full text-xs font-medium">
+                دارای نماد اعتماد الکترونیکی
+              </span>
             </div>
           </div>
 
-          {/* لینک‌های مرتبط */}
-          <div className="flex flex-col space-y-2 text-gray-400">
-            <a href="#" className="hover:text-white transition-colors duration-200">درباره ما</a>
-            <a href="#" className="hover:text-white transition-colors duration-200">تماس با ما</a>
-            <a href="#" className="hover:text-white transition-colors duration-200">حریم خصوصی</a>
+          {/* لینک‌های سریع */}
+          <div className="text-center md:text-right">
+            <h3 className="text-lg font-bold text-white mb-5">لینک‌های مفید</h3>
+            <ul className="space-y-3">
+              {["درباره ما", "تماس با ما", "حریم خصوصی", "شرایط و قوانین", "بلاگ", "سوالات متداول"].map((item) => (
+                <li key={item}>
+                  <a 
+                    href="#" 
+                    className="hover:text-green-400 transition-colors duration-300 block"
+                  >
+                    {item}
+                  </a>
+                </li>
+              ))}
+            </ul>
+          </div>
+
+          {/* اطلاعات تماس */}
+          <div className="text-center md:text-right">
+            <h3 className="text-lg font-bold text-white mb-5">اطلاعات تماس</h3>
+            <ul className="space-y-4">
+              <li className="flex items-center justify-center md:justify-end gap-3">
+                <Phone className="w-5 h-5 text-green-400" />
+                <span>021-2842 6184</span>
+              </li>
+              <li className="flex items-center justify-center md:justify-end gap-3">
+                <Mail className="w-5 h-5 text-green-400" />
+                <span>support@moboshop.ir</span>
+              </li>
+              <li className="flex items-center justify-center md:justify-end gap-3">
+                <MapPin className="w-5 h-5 text-green-400" />
+                <span>تهران، خیابان ولیعصر، نرسیده به میدان ونک</span>
+              </li>
+            </ul>
+          </div>
+
+          {/* شبکه‌های اجتماعی + خبرنامه */}
+          <div className="text-center md:text-right">
+            <h3 className="text-lg font-bold text-white mb-5">ما را دنبال کنید</h3>
+            <div className="flex justify-center md:justify-end gap-5 mb-8">
+              <a 
+                href="#" 
+                className="p-3 bg-gray-800 rounded-xl hover:bg-pink-600 hover:scale-110 transition-all duration-300"
+                aria-label="اینستاگرام"
+              >
+                <Instagram className="w-6 h-6" />
+              </a>
+              <a 
+                href="#" 
+                className="p-3 bg-gray-800 rounded-xl hover:bg-blue-500 hover:scale-110 transition-all duration-300"
+                aria-label="تلگرام"
+              >
+                <Telegram className="w-6 h-6" />
+              </a>
+              <a 
+                href="#" 
+                className="p-3 bg-gray-800 rounded-xl hover:bg-sky-500 hover:scale-110 transition-all duration-300"
+                aria-label="توییتر"
+              >
+                <Twitter className="w-6 h-6" />
+              </a>
+            </div>
+
+            <p className="text-sm text-gray-500 mb-3">با عضویت در خبرنامه از تخفیف‌ها باخبر شوید</p>
+            <div className="flex flex-col sm:flex-row gap-2 max-w-sm mx-auto md:mx-0">
+              <input 
+                type="email" 
+                placeholder="ایمیل شما" 
+                className="px-4 py-3 rounded-xl bg-gray-800 border border-gray-700 focus:border-green-500 focus:outline-none text-white placeholder-gray-500"
+              />
+              <button className="px-6 py-3 bg-green-600 hover:bg-green-700 rounded-xl font-medium transition">
+                عضویت
+              </button>
+            </div>
           </div>
         </div>
 
-        {/* آدرس */}
-        <div className="text-center mt-4 text-gray-400">
-          <p>آدرس: تهران، خیابان انقلاب، پلاک 123</p>
-          <p>تلفن: 021-12345678</p>
+        <div className="border-t border-gray-800 mt-12 pt-8 text-center">
+          <p className="text-sm text-gray-500">
+            © ۱۴۰۴ - تمام حقوق برای 
+            <span className="text-green-400 font-bold mx-1">موبو شاپ</span> 
+            محفوظ است.
+          </p>
+          <p className="text-xs text-gray-600 mt-2">
+            طراحی و توسعه با ❤️ توسط تیم توسعه موبو
+          </p>
         </div>
       </div>
+      </ShopContainer>
     </footer>
   );
 };
